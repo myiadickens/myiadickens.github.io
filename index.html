@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Myia Dickens | Humanoid locomotion</title>
+<meta name="description" content="Myia Dickens, PhD candidate at the University of Notre Dame. Human gait, adaptive prosthesis control, and humanoid locomotion. Seeking a postdoctoral position starting June 2027.">
+<style>
+  :root {
+    --navy: #0C2340;
+    --gold: #C99700;
+    --ink: #1B2430;
+    --muted: #5A6675;
+    --line: #E3E7EC;
+    --bg: #FAFBFC;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.55;
+    font-size: 17px;
+  }
+  a { color: var(--navy); text-decoration-color: var(--gold); text-underline-offset: 3px; }
+  a:hover { color: #000; }
+
+  header {
+    background: var(--navy);
+    color: #fff;
+    padding: 40px 20px 32px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header h1 { margin: 0; font-size: 34px; font-weight: 650; letter-spacing: -0.01em; }
+  header .role { margin: 6px 0 0; color: #C9D3E0; font-size: 16px; }
+  header .seek {
+    display: inline-block;
+    margin: 18px 0 0;
+    padding: 8px 14px;
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    color: var(--gold);
+    font-weight: 600;
+    font-size: 15px;
+  }
+  nav.links { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 15px; }
+  nav.links a { color: #fff; text-decoration-color: rgba(201,151,0,.7); }
+
+  main { padding: 8px 20px 40px; }
+  section { padding: 28px 0 8px; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--gold);
+    margin: 0 0 10px;
+  }
+  h3 { font-size: 18px; margin: 18px 0 4px; color: var(--navy); }
+  p { margin: 0 0 14px; }
+
+  .video {
+    margin: 22px 0 6px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--navy);
+    box-shadow: 0 2px 10px rgba(12,35,64,.15);
+  }
+  .video video { display: block; width: 100%; height: auto; }
+  .caption { font-size: 14px; color: var(--muted); margin: 6px 0 0; }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin: 6px 0 16px;
+  }
+  .stat {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .stat .n { font-size: 26px; font-weight: 700; color: var(--navy); line-height: 1.1; }
+  .stat .l { font-size: 13px; color: var(--muted); margin-top: 4px; }
+
+  .pipe {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 4px 0 16px;
+    font-size: 14px;
+  }
+  .pipe span.box {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--gold);
+    border-radius: 6px;
+    padding: 6px 10px;
+  }
+  .pipe span.arrow { color: var(--muted); }
+
+  ul { padding-left: 20px; margin: 0 0 14px; }
+  li { margin: 0 0 8px; }
+
+  .tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; padding: 0; list-style: none; }
+  .tools li {
+    margin: 0;
+    font-size: 14px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 4px 12px;
+  }
+
+  footer { padding: 24px 20px 40px; font-size: 13px; color: var(--muted); }
+  footer .wrap { border-top: 1px solid var(--line); padding-top: 16px; }
+
+  /* Tablets and laptops (iPad portrait is 820 px wide, landscape 1180 px):
+     a wider column so the clips are large enough to read the phase panel,
+     and the stat tiles sit four across. */
+  @media (min-width: 800px) {
+    .wrap { max-width: 1000px; }
+    body { font-size: 18px; }
+    .stats { grid-template-columns: repeat(4, 1fr); }
+  }
+
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    header { padding: 30px 18px 26px; }
+    header h1 { font-size: 28px; }
+    main, footer { padding-left: 18px; padding-right: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Myia Dickens</h1>
+    <p class="role">PhD candidate, Aerospace and Mechanical Engineering, University of Notre Dame</p>
+    <div class="seek">Seeking a postdoctoral position in humanoid locomotion, starting June 2027</div>
+    <nav class="links" aria-label="Contact">
+      <a href="mailto:mdicken2@nd.edu">mdicken2@nd.edu</a>
+      <a href="assets/Dickens_CV.pdf">CV (PDF)</a>
+      <a href="https://www.linkedin.com/in/myiadickens/">LinkedIn</a>
+      <a href="https://github.com/myiadickens">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="video">
+      <video src="assets/g1_phase_clip.mp4" poster="assets/poster.jpg"
+             autoplay muted loop playsinline controls preload="metadata">
+      </video>
+    </div>
+    <p class="caption">Human level walking retargeted to a Unitree G1 in MuJoCo. A gait phase estimator trained on human shank IMU data reads only G1's simulated shank and tracks its gait phase in real time.</p>
+
+    <section>
+      <h2>The demo</h2>
+      <p>The phase estimator comes from my prosthesis work: a support vector model on 350 ms windows of shank angle and angular velocity, followed by a Kalman filter. It was trained on 21 people from the Camargo et al. open dataset. The person in the clip was held out, so the estimator never saw them.</p>
+      <div class="stats">
+        <div class="stat"><div class="n">2.8%</div><div class="l">mean phase error on G1's shank</div></div>
+        <div class="stat"><div class="n">2.4%</div><div class="l">on the real human IMU, same strides</div></div>
+        <div class="stat"><div class="n">0.99</div><div class="l">correlation, G1 vs human shank angle</div></div>
+        <div class="stat"><div class="n">27</div><div class="l">real strides, nothing edited</div></div>
+      </div>
+      <div class="pipe" aria-label="Pipeline">
+        <span class="box">Human motion capture</span><span class="arrow">&rarr;</span>
+        <span class="box">Retarget to G1 joints</span><span class="arrow">&rarr;</span>
+        <span class="box">G1 in MuJoCo</span><span class="arrow">&rarr;</span>
+        <span class="box">Simulated shank signal</span><span class="arrow">&rarr;</span>
+        <span class="box">Phase estimate</span>
+      </div>
+      <p>Errors are percent of a stride (about 30 ms at this walking speed), measured causally, one sample at a time, as a real-time controller would see them.</p>
+    </section>
+
+    <section>
+      <h2>Under physics: RL motion tracking</h2>
+      <p>The playback above poses G1 frame by frame, so it cannot fall. Here physics is on: a reinforcement learning policy, trained on a GPU cluster, drives G1's motors to follow the same 27 strides while keeping its balance. The gold ghost is the human reference pose. The same phase estimator again reads only G1's shank.</p>
+      <div class="video">
+        <video src="assets/g1_tier2_clip.mp4" poster="assets/poster_tier2.jpg"
+               muted loop playsinline controls preload="metadata">
+        </video>
+      </div>
+      <p class="caption">RL tracking policy on Unitree G1 in MuJoCo, 20,000 training iterations. Solid: the simulated robot. Gold: the retargeted human reference.</p>
+      <div class="stats">
+        <div class="stat"><div class="n">0 / 10</div><div class="l">falls over the full 29 s run</div></div>
+        <div class="stat"><div class="n">4.6&deg;</div><div class="l">leg joint tracking error (human stride-to-stride spread: 2.4&deg;)</div></div>
+        <div class="stat"><div class="n">3.4%</div><div class="l">phase error on G1's shank (2.3% on the real IMU)</div></div>
+        <div class="stat"><div class="n">7.9&deg;</div><div class="l">ankle error, the main gap</div></div>
+      </div>
+      <p>Pass rules were written before training. Balance, walking speed and heading passed; joint precision reached the partial band. Hip and knee error kept falling with more training while ankle error stayed flat, which points at the difference between a robot foot and a human foot, not training time. That is the next thing I am working on.</p>
+    </section>
+
+    <section>
+      <h2>Research direction</h2>
+      <p>Humanoids are starting to learn whole-body skills from human motion, but most human reference data is flat-ground kinematics, policies are deployed unchanged on each robot and then tuned by hand, and controllers are judged by averages that can hide where they fail. Wearable robotics has faced versions of these problems for years. My postdoctoral work would carry its methods over to humanoids.</p>
+      <h3>Terrain-rich human references</h3>
+      <p>Retarget human gait on level ground, ramps and stairs, including ground reaction forces and joint moments, and use the forces as reward terms and evaluation metrics for motion-tracking policies.</p>
+      <h3>Anchored online adaptation</h3>
+      <p>Adapt a small set of low-level parameters on top of a learned policy, starting from a prior and updating slowly inside a trust region, with rate limits, deadbands and a supervisor that falls back to a conservative controller when state estimates fail.</p>
+      <h3>Evaluation beyond averages</h3>
+      <p>Apply repeated-measures and mixed-effects methods from gait science to policy evaluation, treating terrain, task, robot unit and training seed as structured factors, so condition-specific failures are not hidden by pooling.</p>
+    </section>
+
+    <section>
+      <h2>Background: adaptive powered ankle prostheses</h2>
+      <p>My dissertation develops a controller for a powered ankle prosthesis, a robot that has to walk in step with a person.</p>
+      <ul>
+        <li>In a longitudinal study of six prosthesis users, gait kept changing well past the 30-minute acclimation common in research, and the hip response to a powered ankle reversed depending on which device a user wore first. Pooled across users, the effects nearly cancelled.</li>
+        <li>On open able-bodied data, a population-average ankle impedance model roughly doubled the ankle-moment error of per-subject fits.</li>
+        <li>The controller starts each new user from a demographic prior and adapts slowly inside hard limits and a trust region. A safety supervisor switches the ankle to passive behavior when its inputs cannot be trusted.</li>
+        <li>For a single shank IMU, phase classifier lag cost more than classifier accuracy on stair descent, and a noise-aware deadband kept the adaptation rule from chasing sensor noise.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Tools</h2>
+      <ul class="tools">
+        <li>MuJoCo</li>
+        <li>Reinforcement learning (unitree_rl_mjlab)</li>
+        <li>GPU cluster training</li>
+        <li>Python</li>
+        <li>MATLAB</li>
+        <li>Real-time control (100 Hz)</li>
+        <li>IMU filtering and state estimation</li>
+        <li>Mixed-effects statistics</li>
+        <li>Human-subjects research</li>
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    Human gait data in the demo: Camargo et al., open dataset of lower-limb biomechanics on level ground, ramps and stairs, Journal of Biomechanics, 2021. Robot model: Unitree G1 from MuJoCo Menagerie.
+  </div>
+</footer>
+
+</body>
+</html>
